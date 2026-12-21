@@ -1,0 +1,1986 @@
+[
+  {
+    "id": 1,
+    "title": "Organic Alphonso Mango - 2 Dozen Box",
+    "desc": "Hand-picked, naturally ripened Ratnagiri Alphonso mangoes grown without chemical fertilisers or carbide ripening. Rich, sweet and aromatic.",
+    "featured": true,
+    "price": 1800,
+    "previousPrice": 1800,
+    "date": 399,
+    "bestSeller": true,
+    "status": "hot",
+    "collection": "Fruits",
+    "category": "best selling",
+    "type": "Fruits",
+    "size": "",
+    "color": "",
+    "tags": [
+      "fruits",
+      "fresh",
+      "seasonal",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Fruits",
+    "brand": "Organic",
+    "disc": 15,
+    "offer": null,
+    "views": 205,
+    "reviews": 24,
+    "image": "/img/organic/fruit-mango.jpg",
+    "shortName": "mangoes",
+    "longDesc": [
+      "Our Alphonso (Hapus) mangoes are grown in the red-soil orchards of Ratnagiri and ripened naturally in straw, never with calcium carbide. Each 2 dozen box is hand-graded so you get evenly sized, saffron-coloured fruit with a thick, buttery pulp.",
+      "All our fruits are grown under organic practices - natural compost, bio-fertilisers and bio-pesticides - and are never treated with wax, carbide or artificial ripening agents. We harvest to order and pack in breathable, protective boxes so they arrive fresh at your door."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Ratnagiri, Maharashtra"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "2 Dozen Box"
+      ],
+      [
+        "Shelf life",
+        "5-7 days"
+      ],
+      [
+        "Storage",
+        "Keep at room temperature; refrigerate once ripe."
+      ],
+      [
+        "Best used for",
+        "Eat fresh, blend into mango lassi or shakes, make aamras, or use in desserts."
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Organic Vine Tomato - 5 kg",
+    "desc": "Firm, red, farm fresh tomatoes grown using organic manure. Perfect for curries, salads and chutneys.",
+    "featured": true,
+    "price": 350,
+    "previousPrice": 350,
+    "date": 398,
+    "bestSeller": true,
+    "status": "new",
+    "collection": "Vegetables",
+    "category": "best selling",
+    "type": "Vegetables",
+    "size": "",
+    "color": "",
+    "tags": [
+      "vegetables",
+      "farm fresh",
+      "daily use",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Vegetables",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 242,
+    "reviews": 11,
+    "image": "/img/organic/veg-tomato.jpg",
+    "shortName": "tomatoes",
+    "longDesc": [
+      "Deep red, firm tomatoes grown with organic manure and natural pest control. They have the old-fashioned tangy flavour that makes gravies, chutneys and soups taste better.",
+      "Our vegetables come from organic farms where soil health comes first: cow-dung compost, crop rotation and natural pest control instead of chemical sprays. They are harvested fresh, washed and packed with care so you get the taste of the farm."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Maharashtra and Karnataka"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "5-7 days"
+      ],
+      [
+        "Storage",
+        "Store at room temperature; refrigerate when fully ripe."
+      ],
+      [
+        "Best used for",
+        "Use in curries, chutneys, soups, sauces and salads."
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Organic Basmati Rice - 5 kg",
+    "desc": "Extra-long grain, aged aromatic basmati rice from the foothills of the Himalayas. Fluffy and non-sticky.",
+    "featured": true,
+    "price": 1050,
+    "previousPrice": 1050,
+    "date": 397,
+    "bestSeller": true,
+    "status": "hot",
+    "collection": "Rice",
+    "category": "best selling",
+    "type": "Rice",
+    "size": "",
+    "color": "",
+    "tags": [
+      "rice",
+      "staple",
+      "grains",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Rice",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 77,
+    "reviews": 73,
+    "image": "/img/organic/rice-basmati.jpg",
+    "shortName": "Basmati rice",
+    "longDesc": [
+      "Extra-long grain Basmati aged for at least 12 months so it cooks into separate, fluffy grains with the classic aroma. Grown on organic farms at the foothills of the Himalayas and gently milled to retain flavour.",
+      "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Dehradun and Haryana"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "Perfect for biryani, pulao, jeera rice and everyday meals."
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Organic Toor Dal - 5 kg",
+    "desc": "Unpolished toor (arhar) dal, rich in protein and cooks to a creamy texture. Free from chemical polish.",
+    "featured": true,
+    "price": 900,
+    "previousPrice": 900,
+    "date": 396,
+    "bestSeller": true,
+    "status": "hot",
+    "collection": "Pulses",
+    "category": "best selling",
+    "type": "Pulses",
+    "size": "",
+    "color": "",
+    "tags": [
+      "pulses",
+      "dal",
+      "protein",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Pulses",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 88,
+    "reviews": 51,
+    "image": "/img/organic/pulse-toor.jpg",
+    "shortName": "toor dal",
+    "longDesc": [
+      "Unpolished toor (arhar) dal that keeps its natural taste and nutrients - no oil, colour or artificial polish. It cooks to a creamy, flavourful dal in a pressure cooker in under 20 minutes.",
+      "Our pulses are sourced directly from organic farmers, cleaned, graded and packed without any oil, colour or artificial polish. Sorted by hand and machine so you find fewer stones and more flavour in every cup."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Maharashtra and Karnataka"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "Use for everyday dal, sambar, dal fry and khichdi."
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Kashmiri Apple - 2 kg",
+    "desc": "Crisp, juicy red apples from organic orchards of Kashmir valley. Naturally sweet with no wax coating.",
+    "featured": true,
+    "price": 700,
+    "previousPrice": 700,
+    "date": 395,
+    "bestSeller": false,
+    "status": "new",
+    "collection": "Fruits",
+    "category": null,
+    "type": "Fruits",
+    "size": "",
+    "color": "",
+    "tags": [
+      "fruits",
+      "fresh",
+      "seasonal",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Fruits",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 338,
+    "reviews": 12,
+    "image": "/img/organic/fruit-apple.jpg",
+    "shortName": "apples",
+    "longDesc": [
+      "These apples come from small family orchards in Kashmir that follow organic practices - cow-dung compost, no synthetic sprays and no wax polish. They are firm, crunchy and naturally sweet with a lovely red blush.",
+      "All our fruits are grown under organic practices - natural compost, bio-fertilisers and bio-pesticides - and are never treated with wax, carbide or artificial ripening agents. We harvest to order and pack in breathable, protective boxes so they arrive fresh at your door."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Kashmir valley, J&K"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "2 kg"
+      ],
+      [
+        "Shelf life",
+        "2-3 weeks"
+      ],
+      [
+        "Storage",
+        "Store in the fridge crisper drawer."
+      ],
+      [
+        "Best used for",
+        "Great as a snack, in salads, juices, oats and baked desserts."
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Organic Red Onion - 10 kg",
+    "desc": "Pungent, long-lasting red onions from organic farms of Nashik. Sun-dried and carefully graded.",
+    "featured": true,
+    "price": 500,
+    "previousPrice": 500,
+    "date": 394,
+    "bestSeller": true,
+    "status": "sale",
+    "collection": "Vegetables",
+    "category": "best selling",
+    "type": "Vegetables",
+    "size": "",
+    "color": "",
+    "tags": [
+      "vegetables",
+      "farm fresh",
+      "daily use",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Vegetables",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 299,
+    "reviews": 32,
+    "image": "/img/organic/veg-onion.jpg",
+    "shortName": "onions",
+    "longDesc": [
+      "Pungent red onions from Nashik, sun-cured after harvest so they store well. Grown on organic farms with no chemical growth boosters or sprout inhibitors.",
+      "Our vegetables come from organic farms where soil health comes first: cow-dung compost, crop rotation and natural pest control instead of chemical sprays. They are harvested fresh, washed and packed with care so you get the taste of the farm."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Nashik, Maharashtra"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "10 kg"
+      ],
+      [
+        "Shelf life",
+        "1-2 months"
+      ],
+      [
+        "Storage",
+        "Keep in a cool, dry and well-ventilated place."
+      ],
+      [
+        "Best used for",
+        "The base of Indian cooking - use in tadka, gravies, salads and pickles."
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Organic Sona Masoori Rice - 25 kg",
+    "desc": "Light, aromatic medium-grain rice, perfect for everyday South Indian meals. Cold-stored, pesticide free.",
+    "featured": true,
+    "price": 2500,
+    "previousPrice": 2500,
+    "date": 393,
+    "bestSeller": true,
+    "status": "sale",
+    "collection": "Rice",
+    "category": "best selling",
+    "type": "Rice",
+    "size": "",
+    "color": "",
+    "tags": [
+      "rice",
+      "staple",
+      "grains",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Rice",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 59,
+    "reviews": 16,
+    "image": "/img/organic/rice-sona-masoori.jpg",
+    "shortName": "Sona Masoori rice",
+    "longDesc": [
+      "A light, aromatic medium-grain rice that cooks soft without being sticky. The 25 kg sack is ideal for families and gives you the best price per kilo.",
+      "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Andhra Pradesh and Telangana"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "25 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container; sun-dry occasionally."
+      ],
+      [
+        "Best used for",
+        "Ideal for daily rice, curd rice, lemon rice, idli and dosa batter."
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Organic Moong Dal (Yellow) - 5 kg",
+    "desc": "Light and easy to digest split moong dal, ideal for khichdi, soups and dals.",
+    "featured": true,
+    "price": 800,
+    "previousPrice": 800,
+    "date": 392,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Pulses",
+    "category": null,
+    "type": "Pulses",
+    "size": "",
+    "color": "",
+    "tags": [
+      "pulses",
+      "dal",
+      "protein",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Pulses",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 262,
+    "reviews": 58,
+    "image": "/img/organic/pulse-moong-dal.jpg",
+    "shortName": "moong dal",
+    "longDesc": [
+      "Light, easy-to-digest yellow moong dal, split and skinned. It cooks fast and is ideal for the whole family, including kids and elders.",
+      "Our pulses are sourced directly from organic farmers, cleaned, graded and packed without any oil, colour or artificial polish. Sorted by hand and machine so you find fewer stones and more flavour in every cup."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Rajasthan and Madhya Pradesh"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container away from moisture."
+      ],
+      [
+        "Best used for",
+        "Make khichdi, moong dal tadka, halwa, cheela and soups."
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Organic Yelakki Banana - 5 kg",
+    "desc": "Small, sweet and fragrant Yelakki bananas grown on organic farms in Karnataka. Naturally ripened.",
+    "featured": false,
+    "price": 500,
+    "previousPrice": 500,
+    "date": 391,
+    "bestSeller": true,
+    "status": null,
+    "collection": "Fruits",
+    "category": "best selling",
+    "type": "Fruits",
+    "size": "",
+    "color": "",
+    "tags": [
+      "fruits",
+      "fresh",
+      "seasonal",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Fruits",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 75,
+    "reviews": 35,
+    "image": "/img/organic/fruit-banana.jpg",
+    "shortName": "bananas",
+    "longDesc": [
+      "Yelakki bananas are small, fragrant and noticeably sweeter than regular bananas. Ours are grown on organic farms and ripened naturally so they have a firm yet creamy bite.",
+      "All our fruits are grown under organic practices - natural compost, bio-fertilisers and bio-pesticides - and are never treated with wax, carbide or artificial ripening agents. We harvest to order and pack in breathable, protective boxes so they arrive fresh at your door."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Karnataka"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "4-5 days"
+      ],
+      [
+        "Storage",
+        "Keep at room temperature, away from direct sun."
+      ],
+      [
+        "Best used for",
+        "Perfect for kids' lunch boxes, smoothies, milkshakes and pancakes."
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Organic Potato - 10 kg",
+    "desc": "Clean, chemical-free potatoes with great taste and texture. Ideal for everyday cooking.",
+    "featured": false,
+    "price": 450,
+    "previousPrice": 450,
+    "date": 390,
+    "bestSeller": true,
+    "status": null,
+    "collection": "Vegetables",
+    "category": "best selling",
+    "type": "Vegetables",
+    "size": "",
+    "color": "",
+    "tags": [
+      "vegetables",
+      "farm fresh",
+      "daily use",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Vegetables",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 86,
+    "reviews": 75,
+    "image": "/img/organic/veg-potato.jpg",
+    "shortName": "potatoes",
+    "longDesc": [
+      "Clean, firm potatoes with a fine texture, grown without chemical fertilisers or sprout suppressants. They hold shape well when boiled and turn creamy when mashed.",
+      "Our vegetables come from organic farms where soil health comes first: cow-dung compost, crop rotation and natural pest control instead of chemical sprays. They are harvested fresh, washed and packed with care so you get the taste of the farm."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Uttar Pradesh and Punjab"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "10 kg"
+      ],
+      [
+        "Shelf life",
+        "3-4 weeks"
+      ],
+      [
+        "Storage",
+        "Store in a cool, dark, dry place; do not refrigerate."
+      ],
+      [
+        "Best used for",
+        "Ideal for aloo sabzi, parathas, fries, tikki and curries."
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Unpolished Brown Rice - 5 kg",
+    "desc": "Whole-grain brown rice with bran intact. High in fibre and nutrients, naturally grown.",
+    "featured": false,
+    "price": 800,
+    "previousPrice": 800,
+    "date": 389,
+    "bestSeller": false,
+    "status": "new",
+    "collection": "Rice",
+    "category": null,
+    "type": "Rice",
+    "size": "",
+    "color": "",
+    "tags": [
+      "rice",
+      "staple",
+      "grains",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Rice",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 257,
+    "reviews": 12,
+    "image": "/img/organic/rice-brown.jpg",
+    "shortName": "brown rice",
+    "longDesc": [
+      "Whole-grain brown rice with the bran layer intact. Slightly nutty and chewy, it is rich in fibre, magnesium and B-vitamins and has a lower glycaemic index than polished rice.",
+      "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Punjab and Uttarakhand"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "6 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container; refrigerate in hot weather."
+      ],
+      [
+        "Best used for",
+        "Great for healthy bowls, khichdi, pulao and diabetic-friendly meals."
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Whole Green Moong - 5 kg",
+    "desc": "Whole green gram with husk, perfect for sprouts, salads and curries. Naturally grown.",
+    "featured": false,
+    "price": 700,
+    "previousPrice": 700,
+    "date": 388,
+    "bestSeller": false,
+    "status": "new",
+    "collection": "Pulses",
+    "category": null,
+    "type": "Pulses",
+    "size": "",
+    "color": "",
+    "tags": [
+      "pulses",
+      "dal",
+      "protein",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Pulses",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 329,
+    "reviews": 20,
+    "image": "/img/organic/pulse-moong-whole.jpg",
+    "shortName": "whole moong",
+    "longDesc": [
+      "Whole green gram with the husk on, rich in protein and fibre. Soak overnight for sprouts or cook directly for a hearty, earthy dal.",
+      "Our pulses are sourced directly from organic farmers, cleaned, graded and packed without any oil, colour or artificial polish. Sorted by hand and machine so you find fewer stones and more flavour in every cup."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Rajasthan"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "Use for sprouts, salads, usal, curries and soups."
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Nagpur Orange - 3 kg",
+    "desc": "Tangy-sweet Nagpur oranges, full of juice and vitamin C. Grown with natural compost only.",
+    "featured": false,
+    "price": 450,
+    "previousPrice": 450,
+    "date": 387,
+    "bestSeller": false,
+    "status": "sale",
+    "collection": "Fruits",
+    "category": null,
+    "type": "Fruits",
+    "size": "",
+    "color": "",
+    "tags": [
+      "fruits",
+      "fresh",
+      "seasonal",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Fruits",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 154,
+    "reviews": 79,
+    "image": "/img/organic/fruit-orange.jpg",
+    "shortName": "oranges",
+    "longDesc": [
+      "Nagpur oranges are famous for their sweet-tangy juice. These are picked at peak ripeness from orchards that use natural compost and bio-pesticides, so the peel is safe and the juice is pure.",
+      "All our fruits are grown under organic practices - natural compost, bio-fertilisers and bio-pesticides - and are never treated with wax, carbide or artificial ripening agents. We harvest to order and pack in breathable, protective boxes so they arrive fresh at your door."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Nagpur, Maharashtra"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "3 kg"
+      ],
+      [
+        "Shelf life",
+        "7-10 days"
+      ],
+      [
+        "Storage",
+        "Store in a cool place or refrigerate."
+      ],
+      [
+        "Best used for",
+        "Enjoy as fresh juice, segments in salads, or eat on their own."
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Fresh Organic Spinach (Palak) - 2 kg",
+    "desc": "Tender green palak leaves harvested on the day of dispatch. Rich in iron and fibre.",
+    "featured": false,
+    "price": 160,
+    "previousPrice": 160,
+    "date": 386,
+    "bestSeller": false,
+    "status": "hot",
+    "collection": "Vegetables",
+    "category": null,
+    "type": "Vegetables",
+    "size": "",
+    "color": "",
+    "tags": [
+      "vegetables",
+      "farm fresh",
+      "daily use",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Vegetables",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 71,
+    "reviews": 78,
+    "image": "/img/organic/veg-spinach.jpg",
+    "shortName": "palak",
+    "longDesc": [
+      "Tender palak leaves harvested on the day of dispatch from our organic beds. Naturally rich in iron and fibre, with no pesticide residue or chemical colour enhancers.",
+      "Our vegetables come from organic farms where soil health comes first: cow-dung compost, crop rotation and natural pest control instead of chemical sprays. They are harvested fresh, washed and packed with care so you get the taste of the farm."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Pune and Nashik, Maharashtra"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "2 kg"
+      ],
+      [
+        "Shelf life",
+        "2-3 days"
+      ],
+      [
+        "Storage",
+        "Refrigerate wrapped in a cotton cloth."
+      ],
+      [
+        "Best used for",
+        "Make palak paneer, dal palak, parathas, soups and green smoothies."
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Manipur Black Rice - 2 kg",
+    "desc": "Rare, antioxidant-rich black rice with a nutty flavour. Sourced directly from organic farmers.",
+    "featured": false,
+    "price": 700,
+    "previousPrice": 700,
+    "date": 385,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Rice",
+    "category": null,
+    "type": "Rice",
+    "size": "",
+    "color": "",
+    "tags": [
+      "rice",
+      "staple",
+      "grains",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Rice",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 339,
+    "reviews": 55,
+    "image": "/img/organic/rice-black.jpg",
+    "shortName": "black rice",
+    "longDesc": [
+      "Known as the 'forbidden rice', Manipur black rice is rich in anthocyanin antioxidants. It cooks to a deep purple colour with a soft nutty flavour.",
+      "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Manipur"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "2 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container away from moisture."
+      ],
+      [
+        "Best used for",
+        "Use for kheer, pulao, rice salads and traditional Manipuri dishes."
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Organic Chana Dal - 10 kg",
+    "desc": "Golden split Bengal gram, protein rich and full of flavour. Sourced from organic farms of Madhya Pradesh.",
+    "featured": false,
+    "price": 1200,
+    "previousPrice": 1200,
+    "date": 384,
+    "bestSeller": true,
+    "status": null,
+    "collection": "Pulses",
+    "category": "best selling",
+    "type": "Pulses",
+    "size": "",
+    "color": "",
+    "tags": [
+      "pulses",
+      "dal",
+      "protein",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Pulses",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 65,
+    "reviews": 33,
+    "image": "/img/organic/pulse-chana-dal.jpg",
+    "shortName": "chana dal",
+    "longDesc": [
+      "Golden split Bengal gram sourced from organic farms of Madhya Pradesh. Sweet nutty taste, firm texture and very high in plant protein.",
+      "Our pulses are sourced directly from organic farmers, cleaned, graded and packed without any oil, colour or artificial polish. Sorted by hand and machine so you find fewer stones and more flavour in every cup."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Madhya Pradesh"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "10 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "Cook as chana dal fry, puran poli, dal tadka, vada or ground into besan."
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Bhagwa Pomegranate - 2 kg",
+    "desc": "Deep red Bhagwa pomegranates with ruby seeds, farm fresh from organic orchards of Maharashtra.",
+    "featured": true,
+    "price": 600,
+    "previousPrice": 600,
+    "date": 383,
+    "bestSeller": true,
+    "status": "hot",
+    "collection": "Fruits",
+    "category": "best selling",
+    "type": "Fruits",
+    "size": "",
+    "color": "",
+    "tags": [
+      "fruits",
+      "fresh",
+      "seasonal",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Fruits",
+    "brand": "Organic",
+    "disc": 15,
+    "offer": null,
+    "views": 63,
+    "reviews": 76,
+    "image": "/img/organic/fruit-pomegranate.jpg",
+    "shortName": "pomegranates",
+    "longDesc": [
+      "Bhagwa pomegranates are known for their deep ruby arils and rich sweet flavour. Grown on organic farms in the dry belt of Maharashtra, they have a thin skin and very small soft seeds.",
+      "All our fruits are grown under organic practices - natural compost, bio-fertilisers and bio-pesticides - and are never treated with wax, carbide or artificial ripening agents. We harvest to order and pack in breathable, protective boxes so they arrive fresh at your door."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Solapur, Maharashtra"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "2 kg"
+      ],
+      [
+        "Shelf life",
+        "2-3 weeks"
+      ],
+      [
+        "Storage",
+        "Refrigerate; whole fruit keeps well."
+      ],
+      [
+        "Best used for",
+        "Eat the arils fresh, add to raita and salads or press for juice."
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Organic Cauliflower - 4 pcs",
+    "desc": "Fresh white cauliflower heads, grown without chemical pesticides. Crisp and sweet.",
+    "featured": true,
+    "price": 250,
+    "previousPrice": 250,
+    "date": 382,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Vegetables",
+    "category": null,
+    "type": "Vegetables",
+    "size": "",
+    "color": "",
+    "tags": [
+      "vegetables",
+      "farm fresh",
+      "daily use",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Vegetables",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 108,
+    "reviews": 42,
+    "image": "/img/organic/veg-cauliflower.jpg",
+    "shortName": "cauliflower",
+    "longDesc": [
+      "Compact, snow-white cauliflower heads from organic fields. Naturally grown in the cool season so the florets stay tight, sweet and free from worms.",
+      "Our vegetables come from organic farms where soil health comes first: cow-dung compost, crop rotation and natural pest control instead of chemical sprays. They are harvested fresh, washed and packed with care so you get the taste of the farm."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Punjab and Haryana"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "4 pcs"
+      ],
+      [
+        "Shelf life",
+        "5-7 days"
+      ],
+      [
+        "Storage",
+        "Refrigerate in a perforated bag."
+      ],
+      [
+        "Best used for",
+        "Cook as aloo gobi, gobi manchurian, pulao, parathas or roast with spices."
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Kerala Red Matta Rice - 5 kg",
+    "desc": "Traditional red matta rice, hearty and full of fibre. Grown in organic paddy fields of Kerala.",
+    "featured": false,
+    "price": 650,
+    "previousPrice": 650,
+    "date": 381,
+    "bestSeller": true,
+    "status": null,
+    "collection": "Rice",
+    "category": "best selling",
+    "type": "Rice",
+    "size": "",
+    "color": "",
+    "tags": [
+      "rice",
+      "staple",
+      "grains",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Rice",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 254,
+    "reviews": 23,
+    "image": "/img/organic/rice-red.jpg",
+    "shortName": "red matta rice",
+    "longDesc": [
+      "The traditional red rice of Kerala with its bran intact, giving a rustic earthy taste and plenty of fibre. Takes a little longer to cook but stays filling for hours.",
+      "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Kerala"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "Serve with sambar, fish or vegetable curry, or make kanji."
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Organic Masoor Dal (Red Lentils) - 5 kg",
+    "desc": "Quick-cooking red lentils with a mild earthy taste. No colour, no polish.",
+    "featured": false,
+    "price": 600,
+    "previousPrice": 600,
+    "date": 380,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Pulses",
+    "category": null,
+    "type": "Pulses",
+    "size": "",
+    "color": "",
+    "tags": [
+      "pulses",
+      "dal",
+      "protein",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Pulses",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 316,
+    "reviews": 20,
+    "image": "/img/organic/pulse-masoor.jpg",
+    "shortName": "masoor dal",
+    "longDesc": [
+      "Quick-cooking red lentils with a mild earthy flavour. They melt into a smooth, comforting dal in just 15 minutes, with no soaking needed.",
+      "Our pulses are sourced directly from organic farmers, cleaned, graded and packed without any oil, colour or artificial polish. Sorted by hand and machine so you find fewer stones and more flavour in every cup."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Madhya Pradesh and Uttar Pradesh"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "Great for masoor dal tadka, soups, khichdi and kebabs."
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Seedless Green Grapes - 2 kg",
+    "desc": "Sweet, seedless green grapes grown without synthetic pesticides. Washed and packed fresh.",
+    "featured": false,
+    "price": 400,
+    "previousPrice": 400,
+    "date": 379,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Fruits",
+    "category": null,
+    "type": "Fruits",
+    "size": "",
+    "color": "",
+    "tags": [
+      "fruits",
+      "fresh",
+      "seasonal",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Fruits",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 332,
+    "reviews": 44,
+    "image": "/img/organic/fruit-grapes.jpg",
+    "shortName": "grapes",
+    "longDesc": [
+      "Plump, seedless green grapes from the vineyards of Nashik, grown with minimal intervention and without synthetic pesticides. Crisp skin, juicy centre and a clean sweet taste.",
+      "All our fruits are grown under organic practices - natural compost, bio-fertilisers and bio-pesticides - and are never treated with wax, carbide or artificial ripening agents. We harvest to order and pack in breathable, protective boxes so they arrive fresh at your door."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Nashik, Maharashtra"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "2 kg"
+      ],
+      [
+        "Shelf life",
+        "5-7 days"
+      ],
+      [
+        "Storage",
+        "Refrigerate in a breathable bag; wash before eating."
+      ],
+      [
+        "Best used for",
+        "Snack on them, add to fruit chaat, salads or freeze for a cool treat."
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Organic Carrot - 5 kg",
+    "desc": "Sweet and crunchy orange carrots, naturally grown and freshly pulled from the soil.",
+    "featured": false,
+    "price": 400,
+    "previousPrice": 400,
+    "date": 378,
+    "bestSeller": false,
+    "status": "new",
+    "collection": "Vegetables",
+    "category": null,
+    "type": "Vegetables",
+    "size": "",
+    "color": "",
+    "tags": [
+      "vegetables",
+      "farm fresh",
+      "daily use",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Vegetables",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 326,
+    "reviews": 28,
+    "image": "/img/organic/veg-carrot.jpg",
+    "shortName": "carrots",
+    "longDesc": [
+      "Sweet, crunchy orange carrots freshly pulled from organic soil. Their natural sweetness means they taste great raw, in juices or in a traditional gajar halwa.",
+      "Our vegetables come from organic farms where soil health comes first: cow-dung compost, crop rotation and natural pest control instead of chemical sprays. They are harvested fresh, washed and packed with care so you get the taste of the farm."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Punjab and Haryana"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "2-3 weeks"
+      ],
+      [
+        "Storage",
+        "Refrigerate; remove green tops for longer life."
+      ],
+      [
+        "Best used for",
+        "Eat raw, make juice, salads, soups, pulao or gajar ka halwa."
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Ambemohar Aromatic Rice - 10 kg",
+    "desc": "Fragrant short-grain Ambemohar rice with a mango-blossom aroma, from organic farms of Maharashtra.",
+    "featured": false,
+    "price": 1500,
+    "previousPrice": 1500,
+    "date": 377,
+    "bestSeller": false,
+    "status": "new",
+    "collection": "Rice",
+    "category": null,
+    "type": "Rice",
+    "size": "",
+    "color": "",
+    "tags": [
+      "rice",
+      "staple",
+      "grains",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Rice",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 92,
+    "reviews": 79,
+    "image": "/img/organic/rice-ambemohar.jpg",
+    "shortName": "Ambemohar rice",
+    "longDesc": [
+      "A rare short-grain variety named after the mango-blossom fragrance it releases when cooked. Soft, sticky and wonderfully aromatic - a favourite for festive meals.",
+      "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Maharashtra (Maval region)"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "10 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container away from moisture."
+      ],
+      [
+        "Best used for",
+        "Best for varan-bhaat, masale bhaat, khichdi and kheer."
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Organic Urad Dal (White) - 5 kg",
+    "desc": "Skinned split black gram, great for dosa and idli batter, dal makhani and vada.",
+    "featured": false,
+    "price": 1000,
+    "previousPrice": 1000,
+    "date": 376,
+    "bestSeller": false,
+    "status": "sale",
+    "collection": "Pulses",
+    "category": null,
+    "type": "Pulses",
+    "size": "",
+    "color": "",
+    "tags": [
+      "pulses",
+      "dal",
+      "protein",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Pulses",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 332,
+    "reviews": 29,
+    "image": "/img/organic/pulse-urad.jpg",
+    "shortName": "urad dal",
+    "longDesc": [
+      "Skinned split black gram with a creamy white colour. It ferments beautifully, giving soft idlis and crisp dosas, and cooks into a rich, velvety dal.",
+      "Our pulses are sourced directly from organic farmers, cleaned, graded and packed without any oil, colour or artificial polish. Sorted by hand and machine so you find fewer stones and more flavour in every cup."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Madhya Pradesh and Tamil Nadu"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container away from moisture."
+      ],
+      [
+        "Best used for",
+        "Use for idli and dosa batter, vada, dal makhani and papad."
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Organic Papaya - 5 kg",
+    "desc": "Naturally ripened papayas, soft and sweet, great for digestion. Grown on our own organic farm.",
+    "featured": false,
+    "price": 350,
+    "previousPrice": 350,
+    "date": 375,
+    "bestSeller": false,
+    "status": "new",
+    "collection": "Fruits",
+    "category": null,
+    "type": "Fruits",
+    "size": "",
+    "color": "",
+    "tags": [
+      "fruits",
+      "fresh",
+      "seasonal",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": true,
+    "productType": "Fruits",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 230,
+    "reviews": 17,
+    "image": "/img/organic/fruit-papaya.jpg",
+    "shortName": "papayas",
+    "longDesc": [
+      "Our papayas are grown on organic soil and left to ripen on the tree for a deep orange pulp and honey-like sweetness. A natural source of fibre and vitamin A that is gentle on digestion.",
+      "All our fruits are grown under organic practices - natural compost, bio-fertilisers and bio-pesticides - and are never treated with wax, carbide or artificial ripening agents. We harvest to order and pack in breathable, protective boxes so they arrive fresh at your door."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Gujarat and Maharashtra"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "4-5 days"
+      ],
+      [
+        "Storage",
+        "Ripen at room temperature, then refrigerate."
+      ],
+      [
+        "Best used for",
+        "Eat chilled, blend into smoothies or use raw green papaya in curries."
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Organic Okra (Bhindi) - 3 kg",
+    "desc": "Tender green ladyfinger, hand-picked young for the best taste. No chemical sprays.",
+    "featured": false,
+    "price": 300,
+    "previousPrice": 300,
+    "date": 374,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Vegetables",
+    "category": null,
+    "type": "Vegetables",
+    "size": "",
+    "color": "",
+    "tags": [
+      "vegetables",
+      "farm fresh",
+      "daily use",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Vegetables",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 320,
+    "reviews": 13,
+    "image": "/img/organic/veg-okra.jpg",
+    "shortName": "bhindi",
+    "longDesc": [
+      "Young, tender ladyfinger pods picked by hand so they are never stringy. Grown organically and delivered fresh for the perfect crispy bhindi fry.",
+      "Our vegetables come from organic farms where soil health comes first: cow-dung compost, crop rotation and natural pest control instead of chemical sprays. They are harvested fresh, washed and packed with care so you get the taste of the farm."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Gujarat and Karnataka"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "3 kg"
+      ],
+      [
+        "Shelf life",
+        "3-4 days"
+      ],
+      [
+        "Storage",
+        "Refrigerate dry in a paper bag."
+      ],
+      [
+        "Best used for",
+        "Perfect for bhindi masala, kurkuri bhindi, sambar and stuffed bhindi."
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Organic Poha (Flattened Rice) - 5 kg",
+    "desc": "Thick, fluffy flattened rice flakes made from organic rice. Ready in minutes for a healthy breakfast.",
+    "featured": false,
+    "price": 500,
+    "previousPrice": 500,
+    "date": 373,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Rice",
+    "category": null,
+    "type": "Rice",
+    "size": "",
+    "color": "",
+    "tags": [
+      "rice",
+      "staple",
+      "grains",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Rice",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 328,
+    "reviews": 12,
+    "image": "/img/organic/rice-poha.jpg",
+    "shortName": "poha",
+    "longDesc": [
+      "Thick flattened rice flakes made from organically grown paddy. They soften quickly and stay fluffy, so you get a light and healthy breakfast in 10 minutes.",
+      "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Chhattisgarh and Madhya Pradesh"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "6 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "Make kanda poha, dadpe pohe, chivda or poha cutlets."
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Kabuli Chana (White Chickpeas) - 5 kg",
+    "desc": "Large, creamy white chickpeas ideal for chole, hummus and salads. Hand-cleaned and graded.",
+    "featured": false,
+    "price": 800,
+    "previousPrice": 800,
+    "date": 372,
+    "bestSeller": true,
+    "status": null,
+    "collection": "Pulses",
+    "category": "best selling",
+    "type": "Pulses",
+    "size": "",
+    "color": "",
+    "tags": [
+      "pulses",
+      "dal",
+      "protein",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Pulses",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 356,
+    "reviews": 31,
+    "image": "/img/organic/pulse-chickpea.jpg",
+    "shortName": "Kabuli chana",
+    "longDesc": [
+      "Large, creamy white chickpeas that swell well when soaked. Hand-cleaned and graded, they cook soft yet hold their shape in curries.",
+      "Our pulses are sourced directly from organic farmers, cleaned, graded and packed without any oil, colour or artificial polish. Sorted by hand and machine so you find fewer stones and more flavour in every cup."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Madhya Pradesh and Rajasthan"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "Make chole, hummus, chana masala, salads and pulao."
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Organic Pineapple - 4 pcs",
+    "desc": "Juicy, golden pineapples with the perfect balance of sweet and tangy. Harvested fresh on order.",
+    "featured": false,
+    "price": 320,
+    "previousPrice": 320,
+    "date": 371,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Fruits",
+    "category": null,
+    "type": "Fruits",
+    "size": "",
+    "color": "",
+    "tags": [
+      "fruits",
+      "fresh",
+      "seasonal",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Fruits",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 294,
+    "reviews": 73,
+    "image": "/img/organic/fruit-pineapple.jpg",
+    "shortName": "pineapples",
+    "longDesc": [
+      "Naturally ripened pineapples with a golden flesh that balances sweetness and tang. Harvested to order and packed with care so they reach you fresh.",
+      "All our fruits are grown under organic practices - natural compost, bio-fertilisers and bio-pesticides - and are never treated with wax, carbide or artificial ripening agents. We harvest to order and pack in breathable, protective boxes so they arrive fresh at your door."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Kerala and North East India"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "4 pcs"
+      ],
+      [
+        "Shelf life",
+        "4-6 days"
+      ],
+      [
+        "Storage",
+        "Store at room temperature; refrigerate once cut."
+      ],
+      [
+        "Best used for",
+        "Eat in slices, make juice, salsa, raita or add to fruit salad."
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Organic Brinjal - 4 kg",
+    "desc": "Glossy purple brinjals with fewer seeds and a soft, rich taste. Grown with natural compost.",
+    "featured": false,
+    "price": 280,
+    "previousPrice": 280,
+    "date": 370,
+    "bestSeller": false,
+    "status": null,
+    "collection": "Vegetables",
+    "category": null,
+    "type": "Vegetables",
+    "size": "",
+    "color": "",
+    "tags": [
+      "vegetables",
+      "farm fresh",
+      "daily use",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Vegetables",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 258,
+    "reviews": 45,
+    "image": "/img/organic/veg-brinjal.jpg",
+    "shortName": "brinjals",
+    "longDesc": [
+      "Glossy purple brinjals with soft flesh and few seeds, grown with natural compost. They absorb spices beautifully and cook evenly.",
+      "Our vegetables come from organic farms where soil health comes first: cow-dung compost, crop rotation and natural pest control instead of chemical sprays. They are harvested fresh, washed and packed with care so you get the taste of the farm."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Maharashtra and Karnataka"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "4 kg"
+      ],
+      [
+        "Shelf life",
+        "4-5 days"
+      ],
+      [
+        "Storage",
+        "Refrigerate in a breathable bag."
+      ],
+      [
+        "Best used for",
+        "Make baingan bharta, bharwa baingan, sambar or oil-free grilled slices."
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Organic Parboiled Rice - 50 kg Bulk Bag",
+    "desc": "Golden parboiled rice in a 50 kg bag for families, canteens and retailers. Strong grains, great value.",
+    "featured": false,
+    "price": 5000,
+    "previousPrice": 5000,
+    "date": 369,
+    "bestSeller": false,
+    "status": "sale",
+    "collection": "Rice",
+    "category": null,
+    "type": "Rice",
+    "size": "",
+    "color": "",
+    "tags": [
+      "rice",
+      "staple",
+      "grains",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Rice",
+    "brand": "Organic",
+    "disc": 10,
+    "offer": null,
+    "views": 278,
+    "reviews": 79,
+    "image": "/img/organic/rice-parboiled.jpg",
+    "shortName": "parboiled rice",
+    "longDesc": [
+      "Golden parboiled rice in a 50 kg bulk bag. Parboiling locks in nutrients and gives firm, non-sticky grains that stay whole after cooking - perfect for large families, canteens and retailers.",
+      "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Andhra Pradesh and Tamil Nadu"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "50 kg Bulk Bag"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store the bag off the floor in a dry room."
+      ],
+      [
+        "Best used for",
+        "Great for idli and dosa batter, meals rice, biryani and bulk cooking."
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Organic Rajma (Red Kidney Beans) - 5 kg",
+    "desc": "Dark red Rajma Chitra, soft and creamy once cooked. Perfect for rajma-chawal.",
+    "featured": false,
+    "price": 900,
+    "previousPrice": 900,
+    "date": 368,
+    "bestSeller": false,
+    "status": "new",
+    "collection": "Pulses",
+    "category": null,
+    "type": "Pulses",
+    "size": "",
+    "color": "",
+    "tags": [
+      "pulses",
+      "dal",
+      "protein",
+      "organic"
+    ],
+    "availability": "In stock",
+    "topRated": false,
+    "productType": "Pulses",
+    "brand": "Organic",
+    "disc": 20,
+    "offer": null,
+    "views": 272,
+    "reviews": 51,
+    "image": "/img/organic/pulse-rajma.jpg",
+    "shortName": "rajma",
+    "longDesc": [
+      "Dark red Rajma Chitra kidney beans, a hill-region favourite. Soak overnight and cook to a creamy, flavourful gravy with a soft bite.",
+      "Our pulses are sourced directly from organic farmers, cleaned, graded and packed without any oil, colour or artificial polish. Sorted by hand and machine so you find fewer stones and more flavour in every cup."
+    ],
+    "highlights": [
+      [
+        "Origin",
+        "Jammu & Kashmir and Himachal Pradesh"
+      ],
+      [
+        "Certification",
+        "Grown organically - no chemical pesticides or fertilisers"
+      ],
+      [
+        "Pack",
+        "5 kg"
+      ],
+      [
+        "Shelf life",
+        "12 months"
+      ],
+      [
+        "Storage",
+        "Store in an airtight container in a cool, dry place."
+      ],
+      [
+        "Best used for",
+        "The classic rajma-chawal, plus salads, soups and chaat."
+      ]
+    ]
+  }
+]

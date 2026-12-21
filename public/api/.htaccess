@@ -1,0 +1,12 @@
+# Never serve secrets, the mail helper or JSON data files over the web.
+<IfModule mod_authz_core.c>
+  <FilesMatch "^(\.env.*|mailer\.php|.*\.json)$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  <FilesMatch "^(\.env.*|mailer\.php|.*\.json)$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+</IfModule>

@@ -1,0 +1,962 @@
+[
+  {
+    "id": 1,
+    "productId": 1,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Good quality, no chemical smell or wax on the skin. The mangoes stayed fresh for almost a week."
+  },
+  {
+    "id": 2,
+    "productId": 1,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Value for money. Natural taste and good size. I would love to see more pack sizes."
+  },
+  {
+    "id": 3,
+    "productId": 1,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Ordered for my parents and they loved it - reminded them of fruit from their village."
+  },
+  {
+    "id": 4,
+    "productId": 2,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Happy to get chemical-free vegetables at a fair price. Delivery was quick."
+  },
+  {
+    "id": 5,
+    "productId": 2,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Been ordering every week. Consistent quality and the tomatoes last longer in the fridge."
+  },
+  {
+    "id": 6,
+    "productId": 2,
+    "author": {
+      "name": "Suresh Iyer",
+      "image": "/img/reviewers/m2.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Really fresh and clean. You can taste the difference in the curry - no bitterness at all."
+  },
+  {
+    "id": 7,
+    "productId": 3,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Great for daily use. Bulk pack saved me money and the quality is consistent."
+  },
+  {
+    "id": 8,
+    "productId": 3,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Cooks beautifully and the aroma is lovely. Grains are clean with very little broken rice."
+  },
+  {
+    "id": 9,
+    "productId": 3,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Switched from supermarket rice and my family noticed the better taste at once."
+  },
+  {
+    "id": 10,
+    "productId": 4,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Fair price for organic quality. Grains are uniform and clean."
+  },
+  {
+    "id": 11,
+    "productId": 4,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "The toor dal cooks quickly and tastes great. No polish and no artificial colour - clean and well graded."
+  },
+  {
+    "id": 12,
+    "productId": 4,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Using it for the whole family. Protein-rich, tasty and much better than the shop brands."
+  },
+  {
+    "id": 13,
+    "productId": 5,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Good quality, no chemical smell or wax on the skin. The apples stayed fresh for almost a week."
+  },
+  {
+    "id": 14,
+    "productId": 5,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Very sweet and juicy. My family finished it in two days. Delivery was on time, will order again."
+  },
+  {
+    "id": 15,
+    "productId": 5,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Ordered for my parents and they loved it - reminded them of fruit from their village."
+  },
+  {
+    "id": 16,
+    "productId": 6,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Farm fresh onions, delivered within a day of harvest. Quality is far better than the local market."
+  },
+  {
+    "id": 17,
+    "productId": 6,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "My kids actually eat these onions now. Fresh, firm and full of flavour."
+  },
+  {
+    "id": 18,
+    "productId": 6,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Been ordering every week. Consistent quality and the onions last longer in the fridge."
+  },
+  {
+    "id": 19,
+    "productId": 7,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Good rice at a fair price. The pack was sealed well and arrived in perfect condition."
+  },
+  {
+    "id": 20,
+    "productId": 7,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Great for daily use. Bulk pack saved me money and the quality is consistent."
+  },
+  {
+    "id": 21,
+    "productId": 7,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Excellent quality Sona Masoori rice. Non-sticky, fluffy and stays soft even after a few hours."
+  },
+  {
+    "id": 22,
+    "productId": 8,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Finally pulses that taste like they used to. Highly recommended for everyday cooking."
+  },
+  {
+    "id": 23,
+    "productId": 8,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "The moong dal cooks quickly and tastes great. No polish and no artificial colour - clean and well graded."
+  },
+  {
+    "id": 24,
+    "productId": 8,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Good quality, almost no stones or dust. Packing was neat and delivery fast."
+  },
+  {
+    "id": 25,
+    "productId": 9,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Tastes so much better than market bananas. You can really feel the difference of organic farming."
+  },
+  {
+    "id": 26,
+    "productId": 9,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Ordered for my parents and they loved it - reminded them of fruit from their village."
+  },
+  {
+    "id": 27,
+    "productId": 9,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "The bananas were fresh and perfectly ripe. Packing was excellent and nothing was damaged in transit."
+  },
+  {
+    "id": 28,
+    "productId": 10,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Happy to get chemical-free vegetables at a fair price. Delivery was quick."
+  },
+  {
+    "id": 29,
+    "productId": 10,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Really fresh and clean. You can taste the difference in the curry - no bitterness at all."
+  },
+  {
+    "id": 30,
+    "productId": 10,
+    "author": {
+      "name": "Suresh Iyer",
+      "image": "/img/reviewers/m2.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Good quantity for the price and well packed. A few pieces were small but the taste is great."
+  },
+  {
+    "id": 31,
+    "productId": 11,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Cooks beautifully and the aroma is lovely. Grains are clean with very little broken rice."
+  },
+  {
+    "id": 32,
+    "productId": 11,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Excellent quality brown rice. Non-sticky, fluffy and stays soft even after a few hours."
+  },
+  {
+    "id": 33,
+    "productId": 11,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Very clean grains, no stones. Cooking time is a little different, but the result is worth it."
+  },
+  {
+    "id": 34,
+    "productId": 12,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Fresh stock with a natural aroma. Gets soft in the cooker and makes a very creamy dal."
+  },
+  {
+    "id": 35,
+    "productId": 12,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Fair price for organic quality. Grains are uniform and clean."
+  },
+  {
+    "id": 36,
+    "productId": 12,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Using it for the whole family. Protein-rich, tasty and much better than the shop brands."
+  },
+  {
+    "id": 37,
+    "productId": 13,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Good quality, no chemical smell or wax on the skin. The oranges stayed fresh for almost a week."
+  },
+  {
+    "id": 38,
+    "productId": 13,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Ordered for my parents and they loved it - reminded them of fruit from their village."
+  },
+  {
+    "id": 39,
+    "productId": 13,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "The oranges were fresh and perfectly ripe. Packing was excellent and nothing was damaged in transit."
+  },
+  {
+    "id": 40,
+    "productId": 14,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Happy to get chemical-free vegetables at a fair price. Delivery was quick."
+  },
+  {
+    "id": 41,
+    "productId": 14,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Good quantity for the price and well packed. A few pieces were small but the taste is great."
+  },
+  {
+    "id": 42,
+    "productId": 14,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Farm fresh palak, delivered within a day of harvest. Quality is far better than the local market."
+  },
+  {
+    "id": 43,
+    "productId": 15,
+    "author": {
+      "name": "Suresh Iyer",
+      "image": "/img/reviewers/m2.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Very clean grains, no stones. Cooking time is a little different, but the result is worth it."
+  },
+  {
+    "id": 44,
+    "productId": 15,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Cooks beautifully and the aroma is lovely. Grains are clean with very little broken rice."
+  },
+  {
+    "id": 45,
+    "productId": 15,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Great for daily use. Bulk pack saved me money and the quality is consistent."
+  },
+  {
+    "id": 46,
+    "productId": 16,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Fair price for organic quality. Grains are uniform and clean."
+  },
+  {
+    "id": 47,
+    "productId": 16,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Good quality, almost no stones or dust. Packing was neat and delivery fast."
+  },
+  {
+    "id": 48,
+    "productId": 16,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Using it for the whole family. Protein-rich, tasty and much better than the shop brands."
+  },
+  {
+    "id": 49,
+    "productId": 17,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Ordered for my parents and they loved it - reminded them of fruit from their village."
+  },
+  {
+    "id": 50,
+    "productId": 17,
+    "author": {
+      "name": "Suresh Iyer",
+      "image": "/img/reviewers/m2.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Tastes so much better than market pomegranates. You can really feel the difference of organic farming."
+  },
+  {
+    "id": 51,
+    "productId": 17,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "The pomegranates were fresh and perfectly ripe. Packing was excellent and nothing was damaged in transit."
+  },
+  {
+    "id": 52,
+    "productId": 18,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Been ordering every week. Consistent quality and the cauliflower last longer in the fridge."
+  },
+  {
+    "id": 53,
+    "productId": 18,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Happy to get chemical-free vegetables at a fair price. Delivery was quick."
+  },
+  {
+    "id": 54,
+    "productId": 18,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Really fresh and clean. You can taste the difference in the curry - no bitterness at all."
+  },
+  {
+    "id": 55,
+    "productId": 19,
+    "author": {
+      "name": "Suresh Iyer",
+      "image": "/img/reviewers/m2.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Very clean grains, no stones. Cooking time is a little different, but the result is worth it."
+  },
+  {
+    "id": 56,
+    "productId": 19,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Excellent quality red matta rice. Non-sticky, fluffy and stays soft even after a few hours."
+  },
+  {
+    "id": 57,
+    "productId": 19,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Great for daily use. Bulk pack saved me money and the quality is consistent."
+  },
+  {
+    "id": 58,
+    "productId": 20,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Finally pulses that taste like they used to. Highly recommended for everyday cooking."
+  },
+  {
+    "id": 59,
+    "productId": 20,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Using it for the whole family. Protein-rich, tasty and much better than the shop brands."
+  },
+  {
+    "id": 60,
+    "productId": 20,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "The masoor dal cooks quickly and tastes great. No polish and no artificial colour - clean and well graded."
+  },
+  {
+    "id": 61,
+    "productId": 21,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Very sweet and juicy. My family finished it in two days. Delivery was on time, will order again."
+  },
+  {
+    "id": 62,
+    "productId": 21,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Tastes so much better than market grapes. You can really feel the difference of organic farming."
+  },
+  {
+    "id": 63,
+    "productId": 21,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Good quality, no chemical smell or wax on the skin. The grapes stayed fresh for almost a week."
+  },
+  {
+    "id": 64,
+    "productId": 22,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Really fresh and clean. You can taste the difference in the curry - no bitterness at all."
+  },
+  {
+    "id": 65,
+    "productId": 22,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Farm fresh carrots, delivered within a day of harvest. Quality is far better than the local market."
+  },
+  {
+    "id": 66,
+    "productId": 22,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "My kids actually eat these carrots now. Fresh, firm and full of flavour."
+  },
+  {
+    "id": 67,
+    "productId": 23,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Very clean grains, no stones. Cooking time is a little different, but the result is worth it."
+  },
+  {
+    "id": 68,
+    "productId": 23,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Cooks beautifully and the aroma is lovely. Grains are clean with very little broken rice."
+  },
+  {
+    "id": 69,
+    "productId": 23,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Good rice at a fair price. The pack was sealed well and arrived in perfect condition."
+  },
+  {
+    "id": 70,
+    "productId": 24,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Finally pulses that taste like they used to. Highly recommended for everyday cooking."
+  },
+  {
+    "id": 71,
+    "productId": 24,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Using it for the whole family. Protein-rich, tasty and much better than the shop brands."
+  },
+  {
+    "id": 72,
+    "productId": 24,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Fresh stock with a natural aroma. Gets soft in the cooker and makes a very creamy dal."
+  },
+  {
+    "id": 73,
+    "productId": 25,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Value for money. Natural taste and good size. I would love to see more pack sizes."
+  },
+  {
+    "id": 74,
+    "productId": 25,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Tastes so much better than market papayas. You can really feel the difference of organic farming."
+  },
+  {
+    "id": 75,
+    "productId": 25,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "The papayas were fresh and perfectly ripe. Packing was excellent and nothing was damaged in transit."
+  },
+  {
+    "id": 76,
+    "productId": 26,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "My kids actually eat these bhindi now. Fresh, firm and full of flavour."
+  },
+  {
+    "id": 77,
+    "productId": 26,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Happy to get chemical-free vegetables at a fair price. Delivery was quick."
+  },
+  {
+    "id": 78,
+    "productId": 26,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Really fresh and clean. You can taste the difference in the curry - no bitterness at all."
+  },
+  {
+    "id": 79,
+    "productId": 27,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Cooks beautifully and the aroma is lovely. Grains are clean with very little broken rice."
+  },
+  {
+    "id": 80,
+    "productId": 27,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Great for daily use. Bulk pack saved me money and the quality is consistent."
+  },
+  {
+    "id": 81,
+    "productId": 27,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "9th Dec 2026",
+    "desc": "Very clean grains, no stones. Cooking time is a little different, but the result is worth it."
+  },
+  {
+    "id": 82,
+    "productId": 28,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "The Kabuli chana cooks quickly and tastes great. No polish and no artificial colour - clean and well graded."
+  },
+  {
+    "id": 83,
+    "productId": 28,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Using it for the whole family. Protein-rich, tasty and much better than the shop brands."
+  },
+  {
+    "id": 84,
+    "productId": 28,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "27th Nov 2026",
+    "desc": "Finally pulses that taste like they used to. Highly recommended for everyday cooking."
+  },
+  {
+    "id": 85,
+    "productId": 29,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Tastes so much better than market pineapples. You can really feel the difference of organic farming."
+  },
+  {
+    "id": 86,
+    "productId": 29,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Very sweet and juicy. My family finished it in two days. Delivery was on time, will order again."
+  },
+  {
+    "id": 87,
+    "productId": 29,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Value for money. Natural taste and good size. I would love to see more pack sizes."
+  },
+  {
+    "id": 88,
+    "productId": 30,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Been ordering every week. Consistent quality and the brinjals last longer in the fridge."
+  },
+  {
+    "id": 89,
+    "productId": 30,
+    "author": {
+      "name": "Karthik Reddy",
+      "image": "/img/reviewers/m3.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Farm fresh brinjals, delivered within a day of harvest. Quality is far better than the local market."
+  },
+  {
+    "id": 90,
+    "productId": 30,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "My kids actually eat these brinjals now. Fresh, firm and full of flavour."
+  },
+  {
+    "id": 91,
+    "productId": 31,
+    "author": {
+      "name": "Priya Nair",
+      "image": "/img/reviewers/f1.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Cooks beautifully and the aroma is lovely. Grains are clean with very little broken rice."
+  },
+  {
+    "id": 92,
+    "productId": 31,
+    "author": {
+      "name": "Rahul Sharma",
+      "image": "/img/reviewers/m1.jpg"
+    },
+    "publishDate": "14th Dec 2026",
+    "desc": "Very clean grains, no stones. Cooking time is a little different, but the result is worth it."
+  },
+  {
+    "id": 93,
+    "productId": 31,
+    "author": {
+      "name": "Sneha Patil",
+      "image": "/img/reviewers/f3.jpg"
+    },
+    "publishDate": "18th Dec 2026",
+    "desc": "Great for daily use. Bulk pack saved me money and the quality is consistent."
+  },
+  {
+    "id": 94,
+    "productId": 32,
+    "author": {
+      "name": "Kamala Menon",
+      "image": "/img/reviewers/f4.jpg"
+    },
+    "publishDate": "5th Dec 2026",
+    "desc": "Using it for the whole family. Protein-rich, tasty and much better than the shop brands."
+  },
+  {
+    "id": 95,
+    "productId": 32,
+    "author": {
+      "name": "Anita Deshmukh",
+      "image": "/img/reviewers/f2.jpg"
+    },
+    "publishDate": "21st Nov 2026",
+    "desc": "Good quality, almost no stones or dust. Packing was neat and delivery fast."
+  },
+  {
+    "id": 96,
+    "productId": 32,
+    "author": {
+      "name": "Vikram Singh",
+      "image": "/img/reviewers/m4.jpg"
+    },
+    "publishDate": "2nd Dec 2026",
+    "desc": "Finally pulses that taste like they used to. Highly recommended for everyday cooking."
+  }
+]

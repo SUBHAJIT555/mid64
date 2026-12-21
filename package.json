@@ -1,0 +1,28 @@
+{
+  "name": "broccoli",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/export-catalog.mjs && node scripts/sync-api-env.mjs && next build && node scripts/copy-html-indexes.js",
+    "start": "npx serve out",
+    "lint": "next lint",
+    "catalog": "node scripts/export-catalog.mjs",
+    "api:env": "node scripts/sync-api-env.mjs",
+    "php": "npm run php:api",
+    "php:api": "node scripts/export-catalog.mjs && node scripts/sync-api-env.mjs && node scripts/php-api.mjs 8096"
+  },
+  "dependencies": {
+    "moment": "^2.30.1",
+    "next": "14.2.14",
+    "nodemailer": "^6.9.15",
+    "react": "^18",
+    "react-dom": "^18",
+    "sweetalert2": "^11.14.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.14"
+  }
+}
