@@ -13,6 +13,7 @@ import {
   resolveUpiIntent,
   validateCheckout,
 } from "@/libs/payment";
+import { isValidGrams, isWeighed, withWeight } from "@/libs/weight";
 import { useCartContext } from "@/providers/CartContext";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -48,9 +49,19 @@ const CheckoutPrimary = () => {
   const buyNow = currentId
     ? allProducts?.find(({ id }) => id === currentId)
     : null;
+  const currentGrams = parseInt(searchParams.get("grams"));
   const lines = useMemo(
-    () => (buyNow ? [{ ...buyNow, quantity: currentQuantity }] : products || []),
-    [buyNow, currentQuantity, products]
+    () =>
+      buyNow
+        ? [
+            withWeight({
+              ...buyNow,
+              quantity: currentQuantity,
+              grams: isValidGrams(currentGrams) ? currentGrams : undefined,
+            }),
+          ]
+        : products || [],
+    [buyNow, currentQuantity, currentGrams, products]
   );
 
   const [values, setValues] = useState(EMPTY);
@@ -70,7 +81,12 @@ const CheckoutPrimary = () => {
   }, []);
 
   const rawItems = useMemo(
-    () => lines.map(({ id, quantity }) => ({ id, quantity })),
+    () =>
+      lines.map((line) =>
+        isWeighed(line)
+          ? { id: line.id, quantity: line.quantity, grams: line.grams }
+          : { id: line.id, quantity: line.quantity }
+      ),
     [lines]
   );
 

@@ -10,6 +10,10 @@
  *   3. Delivery  = free when (subtotal - promotion) >= shipping.freeAbove, else shipping.charge
  *   4. Payable   = subtotal - promotion + delivery
  * All amounts are whole rupees.
+ *
+ * Weight-based products ("weighed": true in the catalogue) are priced per kg: the customer sends
+ * the weight in grams and the unit price is round(price per kg x grams / 1000). Packs are priced
+ * per piece as before.
  */
 if (!defined('FD_API')) {
     http_response_code(404);
@@ -83,7 +87,16 @@ function fdShipping($amount)
     return $amount >= (int) $rule['freeAbove'] ? 0 : (int) $rule['charge'];
 }
 
-/** Prices cart rows [{id, quantity}] against the catalogue. */
+/** 250 -> "250 g", 1000 -> "1 kg", 1500 -> "1.5 kg" */
+function fdWeightLabel($grams)
+{
+    if ($grams < 1000) {
+        return $grams . ' g';
+    }
+    return rtrim(rtrim(number_format($grams / 1000, 3, '.', ''), '0'), '.') . ' kg';
+}
+
+/** Prices cart rows [{id, quantity, grams?}] against the catalogue. */
 function fdPriceCart($rows, $code, $now, $mobile = '')
 {
     $cat = fdCatalog();
@@ -101,7 +114,7 @@ function fdPriceCart($rows, $code, $now, $mobile = '')
         }
         $id = isset($row['id']) && (is_string($row['id']) || is_int($row['id'])) ? (string) $row['id'] : '';
         $qty = isset($row['quantity']) && is_numeric($row['quantity']) ? (int) $row['quantity'] : 0;
-        if ($id === '' || !isset($cat['byId'][$id]) || isset($seen[$id])) {
+        if ($id === '' || !isset($cat['byId'][$id])) {
             cartFail();
         }
         if ($qty < 1 || $qty > (int) $cat['maxQty']) {
@@ -112,12 +125,37 @@ function fdPriceCart($rows, $code, $now, $mobile = '')
         if ($unit <= 0) {
             cartFail();
         }
-        $seen[$id] = true;
+        $name = (string) $p['name'];
+        $key = $id;
+        $grams = 0;
+        if (!empty($p['weighed'])) {
+            $w = isset($cat['weight']) && is_array($cat['weight']) ? $cat['weight'] : array('min' => 250, 'max' => 50000, 'step' => 50);
+            $g = isset($row['grams']) ? $row['grams'] : null;
+            if (!(is_int($g) || (is_string($g) && ctype_digit($g)))) {
+                cartFail();
+            }
+            $grams = (int) $g;
+            if ($grams < (int) $w['min'] || $grams > (int) $w['max'] || $grams % (int) $w['step'] !== 0) {
+                cartFail();
+            }
+            // price per kg -> price of this weight, rounded to the nearest rupee
+            $unit = intdiv($unit * $grams + 500, 1000);
+            if ($unit <= 0) {
+                cartFail();
+            }
+            $name .= ' (' . fdWeightLabel($grams) . ')';
+            $key = $id . '|' . $grams;
+        }
+        if (isset($seen[$key])) {
+            cartFail();
+        }
+        $seen[$key] = true;
         $lines[] = array(
             'id' => $id,
             'type' => 'product',
-            'name' => substr((string) $p['name'], 0, 180),
+            'name' => substr($name, 0, 180),
             'quantity' => $qty,
+            'grams' => $grams,
             'unit_price' => $unit,
             'line_total' => $unit * $qty,
         );

@@ -2,8 +2,13 @@
 // recalculate every order total on the server (prices never come from the browser).
 // Runs automatically before `yarn build` and `yarn php:api`.
 //
-// Net price = MRP minus the product discount, exactly like src/libs/countDiscount.js.
+// Net price = MRP minus the product discount, rounded to whole rupees, exactly like
+// src/libs/countDiscount.js.
 // Delivery rules mirror src/libs/countShipping.js.
+//
+// Products with sold: "weight" are priced per kg: "price" in the catalogue is the net price
+// of 1 kg and the PHP side prices the weight the customer chose (grams) from it.
+// Weight limits mirror src/libs/weight.js.
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -14,22 +19,21 @@ const products = JSON.parse(readFileSync(join(root, "public", "fakedata", "produ
 // Keep these two in sync with src/libs/countShipping.js
 const FREE_SHIPPING_ABOVE = 999;
 const SHIPPING_CHARGE = 50;
+const WEIGHT = { min: 250, max: 50000, step: 50 };
 
-const fractional = [];
 const catalog = {
   maxQty: 50,
   orderLimits: { min: 100, max: 100000 },
+  weight: WEIGHT,
   shipping: { freeAbove: FREE_SHIPPING_ABOVE, charge: SHIPPING_CHARGE },
   promoCodes: {},
   products: products.map((p) => {
     const net = p.disc ? (p.price * (100 - p.disc)) / 100 : p.price;
-    if (!Number.isInteger(net)) fractional.push(`${p.id} ${p.title} -> ${net}`);
-    return { id: p.id, name: p.title, price: Math.round(net) };
+    const item = { id: p.id, name: p.title, price: Math.round(net) };
+    if (p.sold === "weight") item.weighed = true;
+    return item;
   }),
 };
 
 writeFileSync(join(root, "public", "api", "catalog.json"), JSON.stringify(catalog));
 console.log(`Wrote ${catalog.products.length} products to public/api/catalog.json`);
-if (fractional.length) {
-  console.warn("Warning: these products have a fractional net price (rounded for payment):\n  " + fractional.join("\n  "));
-}

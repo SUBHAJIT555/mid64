@@ -1,10 +1,10 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 "use client";
 
-import countDiscount from "@/libs/countDiscount";
 import countTotalPrice from "@/libs/countTotalPrice";
 import modifyAmount from "@/libs/modifyAmount";
 import sliceText from "@/libs/sliceText";
+import { formatWeight, isWeighed, sameLine, unitPrice } from "@/libs/weight";
 import { useCartContext } from "@/providers/CartContext";
 import { useProductContext } from "@/providers/ProductContext";
 import { useWishlistContext } from "@/providers/WshlistContext";
@@ -19,7 +19,7 @@ const CartProduct = ({
   setIsUpdate,
   isWishlist,
 }) => {
-  const { id, title, price, quantity: quantity1, image, disc, color } = product;
+  const { id, title, quantity: quantity1, image, grams } = product;
   // dom referance
   const inputRef = useRef(null);
   // hooks
@@ -28,7 +28,7 @@ const CartProduct = ({
   const [quantity, setQuantity] = useState(quantity1);
   const { setCurrentProduct } = useProductContext();
   // variables
-  const { netPrice } = countDiscount(price, disc);
+  const netPrice = unitPrice(product);
   const totalPrice = countTotalPrice([{ ...product, quantity }]);
   const netPriceModified = modifyAmount(netPrice);
   const totalPiceModified = modifyAmount(totalPrice);
@@ -57,8 +57,8 @@ const CartProduct = ({
   // handle updated products
   useEffect(() => {
     if (!isWishlist) {
-      const newUptedProducts = [...updateProducts]?.map((product) =>
-        id === product?.id ? { ...product, quantity } : product
+      const newUptedProducts = [...updateProducts]?.map((line) =>
+        sameLine(line, product) ? { ...line, quantity } : line
       );
       setUpdateProducts(newUptedProducts);
     }
@@ -72,7 +72,7 @@ const CartProduct = ({
         onClick={() =>
           isWishlist
             ? deleteProductFromWishlist(id, title)
-            : deleteProductFromCart(id, title)
+            : deleteProductFromCart(id, title, grams)
         }
       >
         x
@@ -86,6 +86,9 @@ const CartProduct = ({
         <h4>
           <Link href={`/products/${id}`}>{sliceText(title, 30)}</Link>
         </h4>
+        {isWeighed(product) && (
+          <span className="cart-weight-tag">{formatWeight(grams || 1000)}</span>
+        )}
       </td>
       <td className="cart-product-price">₹{netPriceModified}</td>
       {isWishlist ? (

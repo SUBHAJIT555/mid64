@@ -1,20 +1,8 @@
-import countDiscount from "./countDiscount";
+import { unitPrice } from "./weight";
 
 const countTotalPrice = (items) => {
-  // calculate total price
-  let totalPrice;
-  if (items?.length) {
-    totalPrice = parseFloat(
-      items?.reduce((ac, { price, quantity, disc }) => {
-        const { netPrice } = countDiscount(price, disc);
-
-        return ac + quantity * netPrice;
-      }, 0)
-    );
-  } else {
-    totalPrice = 0;
-  }
-
-  return totalPrice;
+  // calculate total price (each line = price of its weight/pack x quantity)
+  if (!items?.length) return 0;
+  return items.reduce((total, item) => total + (item.quantity || 0) * unitPrice(item), 0);
 };
 export default countTotalPrice;

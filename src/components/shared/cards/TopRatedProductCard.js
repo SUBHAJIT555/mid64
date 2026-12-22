@@ -54,6 +54,7 @@ const TopRatedProductCard = ({ product, isShowDisc }) => {
         <div className="product-price">
           <span>₹{netPriceModified}</span>
           <del>₹{priceModified}</del>
+          {product?.sold === "weight" && <small className="price-per-kg"> / kg</small>}
         </div>
       </div>
     </div>

@@ -2,9 +2,9 @@
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 import ButtonSecondary from "@/components/shared/buttons/ButtonSecondary";
 import Nodata from "@/components/shared/no-data/Nodata";
-import countDiscount from "@/libs/countDiscount";
 import countTotalPrice from "@/libs/countTotalPrice";
 import modifyAmount from "@/libs/modifyAmount";
+import { formatWeight, isWeighed, unitPrice } from "@/libs/weight";
 
 import { useCartContext } from "@/providers/CartContext";
 import Image from "next/image";
@@ -29,8 +29,9 @@ const HeaderCart = () => {
             <Nodata text={"Empty Cart!"} />
           ) : (
             cartProducts?.map(
-              ({ id, title, image, price, quantity, disc }, idx) => {
-                const { netPrice } = countDiscount(price, disc);
+              (line, idx) => {
+                const { id, title, image, quantity, grams } = line;
+                const netPrice = unitPrice(line);
                 return (
                   <div key={idx} className="mini-cart-item clearfix">
                     <div className="mini-cart-img">
@@ -43,7 +44,7 @@ const HeaderCart = () => {
                         />
                       </Link>
                       <span
-                        onClick={() => deleteProductFromCart(id, title)}
+                        onClick={() => deleteProductFromCart(id, title, grams)}
                         className="mini-cart-item-delete"
                       >
                         <i className="icon-cancel"></i>
@@ -57,6 +58,7 @@ const HeaderCart = () => {
                         </Link>
                       </h6>
                       <span className="mini-cart-quantity">
+                        {isWeighed(line) ? `${formatWeight(grams || 1000)} · ` : ""}
                         {quantity} x ₹{modifyAmount(netPrice)}
                       </span>
                     </div>

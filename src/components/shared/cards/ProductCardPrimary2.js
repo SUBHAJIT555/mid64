@@ -90,6 +90,7 @@ const ProductCardPrimary2 = ({ product, isShowDisc }) => {
         <div className="product-price">
           <span>₹{netPriceModified}</span>
           <del>₹{priceModified}</del>
+          {product?.sold === "weight" && <small className="price-per-kg"> / kg</small>}
         </div>
 
         <div className="product-brief">

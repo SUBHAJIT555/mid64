@@ -13,6 +13,13 @@ import { useCommonContext } from "@/providers/CommonContext";
 import moment from "moment";
 import countCommentLength from "@/libs/countCommentLength";
 import modifyNumber from "@/libs/modifyNumber";
+import {
+  DEFAULT_GRAMS,
+  formatWeight,
+  isWeighed,
+  unitPrice,
+} from "@/libs/weight";
+import ProductWeightPicker from "./ProductWeightPicker";
 const ProductDetailsRight = ({ product }) => {
   // destructure current product
   const { id, title, price, reviews, disc, size, color } = product;
@@ -26,6 +33,9 @@ const ProductDetailsRight = ({ product }) => {
   const inputRef = useRef(null);
   // states
   const [quantity, setQuantity] = useState(1);
+  const weighed = isWeighed(product);
+  const [grams, setGrams] = useState(DEFAULT_GRAMS);
+  const [weightInvalid, setWeightInvalid] = useState(false);
   const [currentColor, setCurrentColor] = useState(color);
   const [currentSize, setCurrentSize] = useState(size?.toLowerCase());
   const [purchaseDate, setPurchaseDate] = useState(null);
@@ -33,6 +43,7 @@ const ProductDetailsRight = ({ product }) => {
   const { type } = value ? value : {};
   const { netPrice } = countDiscount(price, disc);
   const netPriceModified = modifyAmount(netPrice);
+  const weightPrice = weighed ? unitPrice({ ...product, grams }) : 0;
   const priceModified = modifyAmount(price);
   const reviewsLength = countCommentLength(reviews);
   const purchaseDateMilliseconds = moment(purchaseDate)?.valueOf();
@@ -40,7 +51,8 @@ const ProductDetailsRight = ({ product }) => {
     ...product,
     color: currentColor,
     size: currentSize,
-    quantity,
+    quantity: weighed ? 1 : quantity,
+    ...(weighed ? { grams } : {}),
     purchaseDate: purchaseDateMilliseconds,
   };
 
@@ -49,6 +61,7 @@ const ProductDetailsRight = ({ product }) => {
     const calanderFormat = moment(currentDate).format("YYYY-MM-DD");
     setPurchaseDate(calanderFormat);
     const inputParent = inputRef.current;
+    if (!inputParent) return; // weight-based products have no pack stepper
     const input = inputParent.querySelector("input");
 
     setTimeout(() => {
@@ -78,7 +91,23 @@ const ProductDetailsRight = ({ product }) => {
       {/* price */}
       <div className="product-price text-nowrap">
         <span>₹{netPriceModified}</span> <del>₹{priceModified}</del>
+        {weighed && <small className="price-per-kg"> per kg</small>}
       </div>
+      {weighed && (
+        <>
+          <ProductWeightPicker
+            grams={grams}
+            onChange={(g, problem) => {
+              setGrams(g);
+              setWeightInvalid(Boolean(problem));
+            }}
+          />
+          <p className="weight-total">
+            Your price for <strong>{formatWeight(grams)}</strong>:{" "}
+            <strong>₹{modifyAmount(weightPrice)}</strong>
+          </p>
+        </>
+      )}
       {/* description */}
       {product?.desc ? <p>{product.desc}</p> : ""}
 
@@ -104,6 +133,7 @@ const ProductDetailsRight = ({ product }) => {
       {/* add to cart */}
       <div className="ltn__product-details-menu-2">
         <ul>
+          {!weighed && (
           <li>
             <div className="cart-plus-minus" ref={inputRef}>
               <input
@@ -118,18 +148,21 @@ const ProductDetailsRight = ({ product }) => {
                 className="cart-plus-minus-box"
               />
             </div>
-          </li>{" "}
+          </li>
+          )}{" "}
           <li>
             <Link
               onClick={(e) => {
                 e.preventDefault();
+                if (weightInvalid) return;
                 addProductToCart(productToSave);
               }}
               href="#"
-              className="theme-btn-1 btn btn-effect-1"
+              className={`theme-btn-1 btn btn-effect-1${weightInvalid ? " disabled" : ""}`}
               title="Add to Cart"
-              data-bs-toggle="modal"
-              data-bs-target="#add_to_cart_modal"
+              {...(weightInvalid
+                ? { "aria-disabled": "true" }
+                : { "data-bs-toggle": "modal", "data-bs-target": "#add_to_cart_modal" })}
             >
               <i className="fas fa-shopping-cart"></i> <span>ADD TO CART</span>
             </Link>
@@ -143,6 +176,7 @@ const ProductDetailsRight = ({ product }) => {
             <Link
               onClick={(e) => {
                 e.preventDefault();
+                if (weightInvalid) return;
                 addProductToWishlist(productToSave);
               }}
               href="#"

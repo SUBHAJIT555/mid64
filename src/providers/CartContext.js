@@ -3,6 +3,7 @@ import useSweetAlert from "@/hooks/useSweetAlert";
 import addItemsToLocalstorage from "@/libs/addItemsToLocalstorage";
 import getItemsFromLocalstorage from "@/libs/getItemsFromLocalstorage";
 import getAllProducts from "@/libs/getAllProducts";
+import { sameLine, withWeight } from "@/libs/weight";
 import { createContext, useContext, useEffect, useState } from "react";
 const cartContext = createContext(null);
 const CartContextProvider = ({ children }) => {
@@ -19,7 +20,9 @@ const CartContextProvider = ({ children }) => {
           ({ id, title }) => id === item?.id && title === item?.title
         );
         const quantity = Math.max(1, Math.min(50, parseInt(item?.quantity) || 1));
-        return product ? { ...item, price: product.price, disc: product.disc, quantity } : null;
+        return product
+          ? withWeight({ ...item, price: product.price, disc: product.disc, sold: product.sold, quantity })
+          : null;
       })
       .filter(Boolean);
     setCartProducts(valid);
@@ -33,11 +36,12 @@ const CartContextProvider = ({ children }) => {
     addItemsToLocalstorage("cart", []);
   };
   // add  product = localstorage cart
-  const addProductToCart = (currentProduct, isDecreament, isTotalQuantity) => {
-    const { id: currentId, title: currentTitle } = currentProduct;
+  const addProductToCart = (product, isDecreament, isTotalQuantity) => {
+    // weight-based products always carry a weight (1 kg unless the customer chose one)
+    const currentProduct = withWeight(product);
 
-    const modifyableProduct = cartProducts?.find(
-      ({ id, title }) => id === currentId && title === currentTitle
+    const modifyableProduct = cartProducts?.find((line) =>
+      sameLine(line, currentProduct)
     );
     const previousQuantity = modifyableProduct?.quantity;
     const currentQuantity = currentProduct?.quantity;
@@ -45,9 +49,7 @@ const CartContextProvider = ({ children }) => {
     let currentProducts;
     if (isTotalQuantity) {
       currentProducts = cartProducts?.map((product) =>
-        product.id === currentId &&
-        product?.title === currentTitle &&
-        isTotalQuantity
+        sameLine(product, currentProduct) && isTotalQuantity
           ? {
               ...product,
               quantity: currentProduct.quantity,
@@ -67,14 +69,12 @@ const CartContextProvider = ({ children }) => {
 
       if (isAlreadyExist) {
         currentProducts = cartProducts?.map((product) =>
-          product.id === currentId &&
-          product?.title === currentTitle &&
-          isDecreament
+          sameLine(product, currentProduct) && isDecreament
             ? {
                 ...product,
                 quantity: product.quantity - currentProduct?.quantity,
               }
-            : product.id === currentId && product?.title === currentTitle
+            : sameLine(product, currentProduct)
             ? {
                 ...product,
                 quantity: product.quantity + currentProduct?.quantity,
@@ -100,9 +100,10 @@ const CartContextProvider = ({ children }) => {
   };
 
   // delete product = localstorage cart
-  const deleteProductFromCart = (currentId, currentTitle) => {
+  const deleteProductFromCart = (currentId, currentTitle, currentGrams) => {
+    const target = { id: currentId, title: currentTitle, grams: currentGrams };
     const currentProducts = cartProducts?.filter(
-      ({ id, title }) => id !== currentId || title !== currentTitle
+      (line) => !sameLine(line, { ...target, sold: line.sold })
     );
     setCartProducts(currentProducts);
     addItemsToLocalstorage("cart", currentProducts);

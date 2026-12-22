@@ -4,8 +4,8 @@
     "title": "Organic Alphonso Mango - 2 Dozen Box",
     "desc": "Hand-picked, naturally ripened Ratnagiri Alphonso mangoes grown without chemical fertilisers or carbide ripening. Rich, sweet and aromatic.",
     "featured": true,
-    "price": 1800,
-    "previousPrice": 1800,
+    "price": 1530,
+    "previousPrice": 1530,
     "date": 399,
     "bestSeller": true,
     "status": "hot",
@@ -63,11 +63,11 @@
   },
   {
     "id": 2,
-    "title": "Organic Vine Tomato - 5 kg",
+    "title": "Organic Vine Tomato",
     "desc": "Firm, red, farm fresh tomatoes grown using organic manure. Perfect for curries, salads and chutneys.",
     "featured": true,
-    "price": 350,
-    "previousPrice": 350,
+    "price": 60,
+    "previousPrice": 60,
     "date": 398,
     "bestSeller": true,
     "status": "new",
@@ -106,8 +106,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -121,15 +121,16 @@
         "Best used for",
         "Use in curries, chutneys, soups, sauces and salads."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 3,
-    "title": "Organic Basmati Rice - 5 kg",
+    "title": "Organic Basmati Rice",
     "desc": "Extra-long grain, aged aromatic basmati rice from the foothills of the Himalayas. Fluffy and non-sticky.",
     "featured": true,
-    "price": 1050,
-    "previousPrice": 1050,
+    "price": 179,
+    "previousPrice": 179,
     "date": 397,
     "bestSeller": true,
     "status": "hot",
@@ -168,8 +169,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -183,15 +184,16 @@
         "Best used for",
         "Perfect for biryani, pulao, jeera rice and everyday meals."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 4,
-    "title": "Organic Toor Dal - 5 kg",
+    "title": "Organic Toor Dal",
     "desc": "Unpolished toor (arhar) dal, rich in protein and cooks to a creamy texture. Free from chemical polish.",
     "featured": true,
-    "price": 900,
-    "previousPrice": 900,
+    "price": 153,
+    "previousPrice": 153,
     "date": 396,
     "bestSeller": true,
     "status": "hot",
@@ -230,8 +232,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -245,15 +247,16 @@
         "Best used for",
         "Use for everyday dal, sambar, dal fry and khichdi."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 5,
-    "title": "Kashmiri Apple - 2 kg",
+    "title": "Kashmiri Apple",
     "desc": "Crisp, juicy red apples from organic orchards of Kashmir valley. Naturally sweet with no wax coating.",
     "featured": true,
-    "price": 700,
-    "previousPrice": 700,
+    "price": 298,
+    "previousPrice": 298,
     "date": 395,
     "bestSeller": false,
     "status": "new",
@@ -292,8 +295,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "2 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -307,15 +310,16 @@
         "Best used for",
         "Great as a snack, in salads, juices, oats and baked desserts."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 6,
-    "title": "Organic Red Onion - 10 kg",
+    "title": "Organic Red Onion",
     "desc": "Pungent, long-lasting red onions from organic farms of Nashik. Sun-dried and carefully graded.",
     "featured": true,
-    "price": 500,
-    "previousPrice": 500,
+    "price": 43,
+    "previousPrice": 43,
     "date": 394,
     "bestSeller": true,
     "status": "sale",
@@ -354,8 +358,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "10 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -369,15 +373,16 @@
         "Best used for",
         "The base of Indian cooking - use in tadka, gravies, salads and pickles."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 7,
-    "title": "Organic Sona Masoori Rice - 25 kg",
+    "title": "Organic Sona Masoori Rice",
     "desc": "Light, aromatic medium-grain rice, perfect for everyday South Indian meals. Cold-stored, pesticide free.",
     "featured": true,
-    "price": 2500,
-    "previousPrice": 2500,
+    "price": 85,
+    "previousPrice": 85,
     "date": 393,
     "bestSeller": true,
     "status": "sale",
@@ -403,7 +408,7 @@
     "image": "/img/organic/rice-sona-masoori.jpg",
     "shortName": "Sona Masoori rice",
     "longDesc": [
-      "A light, aromatic medium-grain rice that cooks soft without being sticky. The 25 kg sack is ideal for families and gives you the best price per kilo.",
+      "A light, aromatic medium-grain rice that cooks soft without being sticky. Order as much or as little as you need, from 250 g upwards, and pay only for the weight you choose.",
       "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
     ],
     "highlights": [
@@ -416,8 +421,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "25 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -431,15 +436,16 @@
         "Best used for",
         "Ideal for daily rice, curd rice, lemon rice, idli and dosa batter."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 8,
-    "title": "Organic Moong Dal (Yellow) - 5 kg",
+    "title": "Organic Moong Dal (Yellow)",
     "desc": "Light and easy to digest split moong dal, ideal for khichdi, soups and dals.",
     "featured": true,
-    "price": 800,
-    "previousPrice": 800,
+    "price": 136,
+    "previousPrice": 136,
     "date": 392,
     "bestSeller": false,
     "status": null,
@@ -478,8 +484,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -493,15 +499,16 @@
         "Best used for",
         "Make khichdi, moong dal tadka, halwa, cheela and soups."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 9,
-    "title": "Organic Yelakki Banana - 5 kg",
+    "title": "Organic Yelakki Banana",
     "desc": "Small, sweet and fragrant Yelakki bananas grown on organic farms in Karnataka. Naturally ripened.",
     "featured": false,
-    "price": 500,
-    "previousPrice": 500,
+    "price": 85,
+    "previousPrice": 85,
     "date": 391,
     "bestSeller": true,
     "status": null,
@@ -540,8 +547,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -555,15 +562,16 @@
         "Best used for",
         "Perfect for kids' lunch boxes, smoothies, milkshakes and pancakes."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 10,
-    "title": "Organic Potato - 10 kg",
+    "title": "Organic Potato",
     "desc": "Clean, chemical-free potatoes with great taste and texture. Ideal for everyday cooking.",
     "featured": false,
-    "price": 450,
-    "previousPrice": 450,
+    "price": 38,
+    "previousPrice": 38,
     "date": 390,
     "bestSeller": true,
     "status": null,
@@ -602,8 +610,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "10 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -617,15 +625,16 @@
         "Best used for",
         "Ideal for aloo sabzi, parathas, fries, tikki and curries."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 11,
-    "title": "Unpolished Brown Rice - 5 kg",
+    "title": "Unpolished Brown Rice",
     "desc": "Whole-grain brown rice with bran intact. High in fibre and nutrients, naturally grown.",
     "featured": false,
-    "price": 800,
-    "previousPrice": 800,
+    "price": 136,
+    "previousPrice": 136,
     "date": 389,
     "bestSeller": false,
     "status": "new",
@@ -664,8 +673,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -679,15 +688,16 @@
         "Best used for",
         "Great for healthy bowls, khichdi, pulao and diabetic-friendly meals."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 12,
-    "title": "Whole Green Moong - 5 kg",
+    "title": "Whole Green Moong",
     "desc": "Whole green gram with husk, perfect for sprouts, salads and curries. Naturally grown.",
     "featured": false,
-    "price": 700,
-    "previousPrice": 700,
+    "price": 119,
+    "previousPrice": 119,
     "date": 388,
     "bestSeller": false,
     "status": "new",
@@ -726,8 +736,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -741,15 +751,16 @@
         "Best used for",
         "Use for sprouts, salads, usal, curries and soups."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 13,
-    "title": "Nagpur Orange - 3 kg",
+    "title": "Nagpur Orange",
     "desc": "Tangy-sweet Nagpur oranges, full of juice and vitamin C. Grown with natural compost only.",
     "featured": false,
-    "price": 450,
-    "previousPrice": 450,
+    "price": 128,
+    "previousPrice": 128,
     "date": 387,
     "bestSeller": false,
     "status": "sale",
@@ -788,8 +799,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "3 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -803,15 +814,16 @@
         "Best used for",
         "Enjoy as fresh juice, segments in salads, or eat on their own."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 14,
-    "title": "Fresh Organic Spinach (Palak) - 2 kg",
+    "title": "Fresh Organic Spinach (Palak)",
     "desc": "Tender green palak leaves harvested on the day of dispatch. Rich in iron and fibre.",
     "featured": false,
-    "price": 160,
-    "previousPrice": 160,
+    "price": 68,
+    "previousPrice": 68,
     "date": 386,
     "bestSeller": false,
     "status": "hot",
@@ -850,8 +862,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "2 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -865,15 +877,16 @@
         "Best used for",
         "Make palak paneer, dal palak, parathas, soups and green smoothies."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 15,
-    "title": "Manipur Black Rice - 2 kg",
+    "title": "Manipur Black Rice",
     "desc": "Rare, antioxidant-rich black rice with a nutty flavour. Sourced directly from organic farmers.",
     "featured": false,
-    "price": 700,
-    "previousPrice": 700,
+    "price": 298,
+    "previousPrice": 298,
     "date": 385,
     "bestSeller": false,
     "status": null,
@@ -912,8 +925,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "2 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -927,15 +940,16 @@
         "Best used for",
         "Use for kheer, pulao, rice salads and traditional Manipuri dishes."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 16,
-    "title": "Organic Chana Dal - 10 kg",
+    "title": "Organic Chana Dal",
     "desc": "Golden split Bengal gram, protein rich and full of flavour. Sourced from organic farms of Madhya Pradesh.",
     "featured": false,
-    "price": 1200,
-    "previousPrice": 1200,
+    "price": 102,
+    "previousPrice": 102,
     "date": 384,
     "bestSeller": true,
     "status": null,
@@ -974,8 +988,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "10 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -989,15 +1003,16 @@
         "Best used for",
         "Cook as chana dal fry, puran poli, dal tadka, vada or ground into besan."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 17,
-    "title": "Bhagwa Pomegranate - 2 kg",
+    "title": "Bhagwa Pomegranate",
     "desc": "Deep red Bhagwa pomegranates with ruby seeds, farm fresh from organic orchards of Maharashtra.",
     "featured": true,
-    "price": 600,
-    "previousPrice": 600,
+    "price": 255,
+    "previousPrice": 255,
     "date": 383,
     "bestSeller": true,
     "status": "hot",
@@ -1036,8 +1051,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "2 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1051,15 +1066,16 @@
         "Best used for",
         "Eat the arils fresh, add to raita and salads or press for juice."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 18,
     "title": "Organic Cauliflower - 4 pcs",
     "desc": "Fresh white cauliflower heads, grown without chemical pesticides. Crisp and sweet.",
     "featured": true,
-    "price": 250,
-    "previousPrice": 250,
+    "price": 213,
+    "previousPrice": 213,
     "date": 382,
     "bestSeller": false,
     "status": null,
@@ -1117,11 +1133,11 @@
   },
   {
     "id": 19,
-    "title": "Kerala Red Matta Rice - 5 kg",
+    "title": "Kerala Red Matta Rice",
     "desc": "Traditional red matta rice, hearty and full of fibre. Grown in organic paddy fields of Kerala.",
     "featured": false,
-    "price": 650,
-    "previousPrice": 650,
+    "price": 111,
+    "previousPrice": 111,
     "date": 381,
     "bestSeller": true,
     "status": null,
@@ -1160,8 +1176,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1175,15 +1191,16 @@
         "Best used for",
         "Serve with sambar, fish or vegetable curry, or make kanji."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 20,
-    "title": "Organic Masoor Dal (Red Lentils) - 5 kg",
+    "title": "Organic Masoor Dal (Red Lentils)",
     "desc": "Quick-cooking red lentils with a mild earthy taste. No colour, no polish.",
     "featured": false,
-    "price": 600,
-    "previousPrice": 600,
+    "price": 102,
+    "previousPrice": 102,
     "date": 380,
     "bestSeller": false,
     "status": null,
@@ -1222,8 +1239,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1237,15 +1254,16 @@
         "Best used for",
         "Great for masoor dal tadka, soups, khichdi and kebabs."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 21,
-    "title": "Seedless Green Grapes - 2 kg",
+    "title": "Seedless Green Grapes",
     "desc": "Sweet, seedless green grapes grown without synthetic pesticides. Washed and packed fresh.",
     "featured": false,
-    "price": 400,
-    "previousPrice": 400,
+    "price": 170,
+    "previousPrice": 170,
     "date": 379,
     "bestSeller": false,
     "status": null,
@@ -1284,8 +1302,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "2 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1299,15 +1317,16 @@
         "Best used for",
         "Snack on them, add to fruit chaat, salads or freeze for a cool treat."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 22,
-    "title": "Organic Carrot - 5 kg",
+    "title": "Organic Carrot",
     "desc": "Sweet and crunchy orange carrots, naturally grown and freshly pulled from the soil.",
     "featured": false,
-    "price": 400,
-    "previousPrice": 400,
+    "price": 68,
+    "previousPrice": 68,
     "date": 378,
     "bestSeller": false,
     "status": "new",
@@ -1346,8 +1365,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1361,15 +1380,16 @@
         "Best used for",
         "Eat raw, make juice, salads, soups, pulao or gajar ka halwa."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 23,
-    "title": "Ambemohar Aromatic Rice - 10 kg",
+    "title": "Ambemohar Aromatic Rice",
     "desc": "Fragrant short-grain Ambemohar rice with a mango-blossom aroma, from organic farms of Maharashtra.",
     "featured": false,
-    "price": 1500,
-    "previousPrice": 1500,
+    "price": 128,
+    "previousPrice": 128,
     "date": 377,
     "bestSeller": false,
     "status": "new",
@@ -1408,8 +1428,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "10 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1423,15 +1443,16 @@
         "Best used for",
         "Best for varan-bhaat, masale bhaat, khichdi and kheer."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 24,
-    "title": "Organic Urad Dal (White) - 5 kg",
+    "title": "Organic Urad Dal (White)",
     "desc": "Skinned split black gram, great for dosa and idli batter, dal makhani and vada.",
     "featured": false,
-    "price": 1000,
-    "previousPrice": 1000,
+    "price": 170,
+    "previousPrice": 170,
     "date": 376,
     "bestSeller": false,
     "status": "sale",
@@ -1470,8 +1491,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1485,15 +1506,16 @@
         "Best used for",
         "Use for idli and dosa batter, vada, dal makhani and papad."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 25,
-    "title": "Organic Papaya - 5 kg",
+    "title": "Organic Papaya",
     "desc": "Naturally ripened papayas, soft and sweet, great for digestion. Grown on our own organic farm.",
     "featured": false,
-    "price": 350,
-    "previousPrice": 350,
+    "price": 60,
+    "previousPrice": 60,
     "date": 375,
     "bestSeller": false,
     "status": "new",
@@ -1532,8 +1554,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1547,15 +1569,16 @@
         "Best used for",
         "Eat chilled, blend into smoothies or use raw green papaya in curries."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 26,
-    "title": "Organic Okra (Bhindi) - 3 kg",
+    "title": "Organic Okra (Bhindi)",
     "desc": "Tender green ladyfinger, hand-picked young for the best taste. No chemical sprays.",
     "featured": false,
-    "price": 300,
-    "previousPrice": 300,
+    "price": 85,
+    "previousPrice": 85,
     "date": 374,
     "bestSeller": false,
     "status": null,
@@ -1594,8 +1617,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "3 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1609,15 +1632,16 @@
         "Best used for",
         "Perfect for bhindi masala, kurkuri bhindi, sambar and stuffed bhindi."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 27,
-    "title": "Organic Poha (Flattened Rice) - 5 kg",
+    "title": "Organic Poha (Flattened Rice)",
     "desc": "Thick, fluffy flattened rice flakes made from organic rice. Ready in minutes for a healthy breakfast.",
     "featured": false,
-    "price": 500,
-    "previousPrice": 500,
+    "price": 85,
+    "previousPrice": 85,
     "date": 373,
     "bestSeller": false,
     "status": null,
@@ -1656,8 +1680,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1671,15 +1695,16 @@
         "Best used for",
         "Make kanda poha, dadpe pohe, chivda or poha cutlets."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 28,
-    "title": "Kabuli Chana (White Chickpeas) - 5 kg",
+    "title": "Kabuli Chana (White Chickpeas)",
     "desc": "Large, creamy white chickpeas ideal for chole, hummus and salads. Hand-cleaned and graded.",
     "featured": false,
-    "price": 800,
-    "previousPrice": 800,
+    "price": 136,
+    "previousPrice": 136,
     "date": 372,
     "bestSeller": true,
     "status": null,
@@ -1718,8 +1743,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1733,15 +1758,16 @@
         "Best used for",
         "Make chole, hummus, chana masala, salads and pulao."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 29,
     "title": "Organic Pineapple - 4 pcs",
     "desc": "Juicy, golden pineapples with the perfect balance of sweet and tangy. Harvested fresh on order.",
     "featured": false,
-    "price": 320,
-    "previousPrice": 320,
+    "price": 272,
+    "previousPrice": 272,
     "date": 371,
     "bestSeller": false,
     "status": null,
@@ -1799,11 +1825,11 @@
   },
   {
     "id": 30,
-    "title": "Organic Brinjal - 4 kg",
+    "title": "Organic Brinjal",
     "desc": "Glossy purple brinjals with fewer seeds and a soft, rich taste. Grown with natural compost.",
     "featured": false,
-    "price": 280,
-    "previousPrice": 280,
+    "price": 60,
+    "previousPrice": 60,
     "date": 370,
     "bestSeller": false,
     "status": null,
@@ -1842,8 +1868,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "4 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1857,15 +1883,16 @@
         "Best used for",
         "Make baingan bharta, bharwa baingan, sambar or oil-free grilled slices."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 31,
-    "title": "Organic Parboiled Rice - 50 kg Bulk Bag",
-    "desc": "Golden parboiled rice in a 50 kg bag for families, canteens and retailers. Strong grains, great value.",
+    "title": "Organic Parboiled Rice",
+    "desc": "Golden parboiled rice for families, canteens and retailers; order any weight up to 50 kg. Strong grains, great value.",
     "featured": false,
-    "price": 5000,
-    "previousPrice": 5000,
+    "price": 85,
+    "previousPrice": 85,
     "date": 369,
     "bestSeller": false,
     "status": "sale",
@@ -1891,7 +1918,7 @@
     "image": "/img/organic/rice-parboiled.jpg",
     "shortName": "parboiled rice",
     "longDesc": [
-      "Golden parboiled rice in a 50 kg bulk bag. Parboiling locks in nutrients and gives firm, non-sticky grains that stay whole after cooking - perfect for large families, canteens and retailers.",
+      "Golden parboiled rice, sold by weight. Parboiling locks in nutrients and gives firm, non-sticky grains that stay whole after cooking - perfect for large families, canteens and retailers.",
       "Our rice is grown on organic paddy fields without chemical fertilisers or pesticides, then cleaned, graded and packed hygienically with minimal polishing. Each pack is sealed to protect aroma and freshness."
     ],
     "highlights": [
@@ -1904,8 +1931,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "50 kg Bulk Bag"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1919,15 +1946,16 @@
         "Best used for",
         "Great for idli and dosa batter, meals rice, biryani and bulk cooking."
       ]
-    ]
+    ],
+    "sold": "weight"
   },
   {
     "id": 32,
-    "title": "Organic Rajma (Red Kidney Beans) - 5 kg",
+    "title": "Organic Rajma (Red Kidney Beans)",
     "desc": "Dark red Rajma Chitra, soft and creamy once cooked. Perfect for rajma-chawal.",
     "featured": false,
-    "price": 900,
-    "previousPrice": 900,
+    "price": 153,
+    "previousPrice": 153,
     "date": 368,
     "bestSeller": false,
     "status": "new",
@@ -1966,8 +1994,8 @@
         "Grown organically - no chemical pesticides or fertilisers"
       ],
       [
-        "Pack",
-        "5 kg"
+        "Sold by",
+        "Weight: order from 250 g upwards, priced per kg"
       ],
       [
         "Shelf life",
@@ -1981,6 +2009,7 @@
         "Best used for",
         "The classic rajma-chawal, plus salads, soups and chaat."
       ]
-    ]
+    ],
+    "sold": "weight"
   }
 ]

@@ -16481,3 +16481,116 @@ input.cart-plus-minus-box {
     font-size: 20px;
   }
 }
+
+/* Weight-based products: picker, price notes, cart weight tag */
+.price-per-kg {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ltn__paragraph-color, #5c727d);
+  margin-left: 2px;
+}
+.weight-picker {
+  margin: 18px 0 8px;
+  padding: 16px 18px;
+  border: 1px solid #e3ebd2;
+  border-radius: 6px;
+  background: #f8fbf1;
+}
+.weight-picker-title {
+  margin: 0 0 10px;
+  font-weight: 700;
+  color: var(--ltn__heading-color, #071c1f);
+}
+.weight-picker-title small {
+  font-weight: 500;
+  color: var(--ltn__paragraph-color, #5c727d);
+}
+.weight-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.weight-chip {
+  min-width: 70px;
+  padding: 8px 14px;
+  border: 1px solid #cfdcb5;
+  border-radius: 4px;
+  background: #fff;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  color: var(--ltn__heading-color, #071c1f);
+  transition: all 0.15s ease;
+}
+.weight-chip:hover {
+  border-color: var(--ltn__secondary-color, #80b500);
+}
+.weight-chip.is-active {
+  background: var(--ltn__secondary-color, #80b500);
+  border-color: var(--ltn__secondary-color, #80b500);
+  color: #fff;
+}
+.weight-custom {
+  margin-top: 14px;
+}
+.weight-custom label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: var(--ltn__paragraph-color, #5c727d);
+}
+.weight-custom-row {
+  display: flex;
+  gap: 8px;
+  max-width: 280px;
+}
+.weight-custom-row input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  padding: 0 12px;
+  border: 1px solid #cfdcb5;
+  border-radius: 4px;
+  background: #fff;
+}
+.weight-custom-row input[aria-invalid="true"] {
+  border-color: #c0392b;
+}
+.weight-unit-select {
+  flex: 0 0 76px;
+  height: 44px;
+  margin: 0;
+  padding: 0 8px;
+  border: 1px solid #cfdcb5;
+  border-radius: 4px;
+  background: #fff;
+  font-weight: 600;
+}
+.weight-error {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: #c0392b;
+}
+.weight-total {
+  margin: 10px 0 14px;
+  font-size: 16px;
+}
+.weight-total strong {
+  color: var(--ltn__heading-color, #071c1f);
+}
+.ltn__product-details-menu-2 a.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+.cart-weight-tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  background: #eef5dc;
+  font-size: 12px;
+  font-weight: 700;
+  color: #4f7a00;
+}

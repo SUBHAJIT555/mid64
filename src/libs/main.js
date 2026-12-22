@@ -268,7 +268,7 @@ const main = () => {
           --------------------------------------------------------- */
 
       // React-controlled selects must stay native: nice-select hides them, so picks never reach onChange.
-      $("select").not(".checkout-select").niceSelect();
+      $("select").not(".checkout-select, .weight-unit-select").niceSelect();
 
       /* ---------------------------------------------------------
               datepicker

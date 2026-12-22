@@ -59,7 +59,7 @@ const ProductCard2 = ({ product }) => {
           </Link>
         </h2>
         <div className="product-price">
-          <span>₹{netPriceModified}</span> <del>₹{priceModified}</del>
+          <span>₹{netPriceModified}</span> <del>₹{priceModified}</del> {product?.sold === "weight" && <small className="price-per-kg"> / kg</small>}
         </div>
       </div>
     </div>
